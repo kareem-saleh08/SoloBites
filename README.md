@@ -2,8 +2,11 @@
 
 Beginner-friendly recipes for solo cooks. Quick, affordable meals with clear step-by-step instructions, substitution ideas, and a tip on each recipe specifically for first-time cooks.
 
-## Intro and How It Works
-Solo Bites is a full-stack web application designed for people living alone who have little cooking experience and don't know what to make. The app solves a real daily problem — "what should I cook tonight?" — by recommending beginner-friendly, low-effort recipes personalized to each user's dietary preferences, allergies, budget, and available time. After signing up and completing a short onboarding quiz, users receive a curated list of recipes matched to their profile. Allergen conflicts are automatically filtered out, cuisine and budget preferences are pre-applied, and every recipe includes step-by-step instructions, ingredient substitutions, and a beginner tip. Users can save favorite recipes and revisit them anytime.
+## What Problem does Solobites Solve?
+Solo Bites is a full-stack web application designed for people living alone who have little cooking experience and don't know what to make. The app solves a real daily problem — "what should I cook tonight?" — by recommending beginner-friendly, low-effort recipes personalized to each user's dietary preferences, allergies, budget, and available time. 
+
+## How it Works
+After signing up and completing a short onboarding quiz, users receive a curated list of recipes matched to their profile. Allergen conflicts are automatically filtered out, cuisine and budget preferences are pre-applied, and every recipe includes step-by-step instructions, ingredient substitutions, and a beginner tip. Users can save favorite recipes and revisit them anytime.
 
 ## Features
 
